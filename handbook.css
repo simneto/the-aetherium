@@ -1,0 +1,11 @@
+.handbook-hero{background:radial-gradient(ellipse at 81% 15%,#6e634e,#44483e 47%,#1c2e36 78%);border-color:#b2a080}
+#quick-distinctions,#glossary,.hbook-entry{scroll-margin-top:110px}
+.hbook-pairs dt{font-weight:700;color:#ffe0b0;margin-top:12px}.hbook-pairs dd{margin:4px 0;line-height:1.6}
+.hbook-controls{display:grid;grid-template-columns:1fr 1fr;gap:7px 12px;grid-template-areas:"search topic" "query group" "clear status";margin-bottom:20px}
+.hbook-controls [for=hbook-query]{grid-area:search}.hbook-controls [for=hbook-group]{grid-area:topic}
+#hbook-query{grid-area:query}#hbook-group{grid-area:group}#hbook-clear{grid-area:clear;justify-self:start}#hbook-status{grid-area:status;margin:3px 0}
+.hbook-controls input,.hbook-controls select,.hbook-controls button{min-height:44px;min-width:0;max-width:100%}
+.hbook-controls label{font-weight:650}
+.hbook-entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.hbook-entry h3,.hbook-entry p{margin-top:4px}
+.hbook-entry[hidden],.hbook-controls[hidden]{display:none}
+@media(max-width:590px){.hbook-entries{grid-template-columns:1fr}.hbook-controls{grid-template-columns:1fr;grid-template-areas:"search" "query" "topic" "group" "clear" "status"}}

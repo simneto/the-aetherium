@@ -1,0 +1,14 @@
+.orientation-board{border:1px solid #5e767e;border-radius:12px;padding:clamp(16px,3vw,30px);margin-bottom:26px;background:linear-gradient(135deg,#1b2e38,#101c29)}
+.orientation-board h2{margin:.4rem 0;font:400 clamp(32px,5vw,48px)/1.08 Georgia,serif}
+.orientation-board p{color:#ccdce0;max-width:67ch}
+.orientation-board .kicker{color:#f1cea0}
+.orientation-routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.orientation-routes article{border:1px solid #516b76;border-radius:8px;padding:14px;background:#101c28}
+.orientation-routes h3{font:400 24px/1.15 Georgia,serif;margin:4px 0 12px}
+.orientation-routes ol{padding-inline-start:1.35em;margin:0}
+.orientation-board a{display:inline-flex;align-items:center;min-height:44px;color:#f8d9a6;text-decoration:underline;text-underline-offset:4px}
+.orientation-board a:focus-visible{outline:2px solid #f8d9a6;outline-offset:3px}
+.orientation-routes li::marker{color:#a9c8cf;font:600 13px system-ui,sans-serif}
+.orientation-index{display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:14px}
+#orientation-board,#wings-title{scroll-margin-top:145px}
+@media(max-width:760px){.orientation-routes{grid-template-columns:1fr}}

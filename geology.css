@@ -1,0 +1,18 @@
+.earth-hero{padding:clamp(34px,7vw,92px) max(18px,calc((100% - 1120px)/2));background:repeating-linear-gradient(167deg,#201e1e 0 12px,#2c2522 13px 29px,#372b24 30px 56px);border-bottom:1px solid #9c7855}
+.earth-hero h1{font:400 clamp(44px,9vw,96px)/1 Georgia,serif;margin:12px 0}
+.earth-hero p:not(.kicker){font-size:clamp(17px,3vw,23px);color:#f0dfd0;max-width:33ch}
+.earth-hero a{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;background:#151c24;border:1px solid #b99977;border-radius:8px}
+.earth-cutaway{background:#0b131b;border:1px solid #536779;border-radius:10px;max-width:720px;margin:16px auto 10px}
+.earth-cutaway svg{display:block;width:100%;height:auto}
+.earth-cutaway .selected{stroke:#fff3cd;stroke-width:5}
+.earth-units{display:flex;gap:7px;flex-wrap:wrap;margin-block:14px}
+.earth-units button,#strata-form button{min-height:44px}
+.earth-units button[aria-pressed=true]{border-color:#ffe2a7;background:#463626;color:#fff3d5}
+.earth-readout{padding:12px;border-left:3px solid #e8bd83;background:#111c27}
+#strata-form fieldset{border:1px solid #627685;border-radius:8px;padding:10px;margin:0 0 14px;min-width:0}
+#strata-form legend{padding:0 5px;font-weight:650;color:#fff0d9}
+#strata-form label{min-height:44px;display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;padding:8px}
+#strata-form input{accent-color:#f1c88e}
+.earth-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#terrace,#field-check,#rock-clock,.earth-cards article{scroll-margin-top:100px}
+@media(max-width:640px){.earth-cards{grid-template-columns:1fr}}

@@ -1,0 +1,15 @@
+.kin-hero{background:radial-gradient(ellipse at 84% 10%,#215f67 0,transparent 58%),linear-gradient(126deg,#101624,#102f3a);border-bottom:1px solid #487a82}
+.kin-controls:not([hidden]){display:flex;flex-wrap:wrap;gap:.55rem;margin-block:1rem}
+.kin-controls button{font:inherit;font-weight:650;background:#151f29;color:#e0efed;border:1px solid #669796;border-radius:.55rem;min-height:44px;padding:.45rem .8rem;cursor:pointer}
+.kin-controls button[aria-pressed=true]{background:#abedde;color:#112b26;border-color:#abedde}
+.kin-controls button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.kin-tree{margin:1rem 0;background:#101e28;border:1px solid #45646f;border-radius:.8rem;overflow:hidden}
+.kin-tree svg{display:block;width:100%;max-width:640px;margin-inline:auto}
+.kin-tree .grid{stroke:#345563;stroke-width:1;fill:none;opacity:.55}
+.kin-tree .branch{stroke:#74939a;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.kin-tree .branch[data-active=true]{stroke:#abedde;stroke-width:4.5}
+.kin-tree .fork{fill:#172a34;stroke:#b0c9cf;stroke-width:2}
+.kin-tree .fork[data-active=true]{fill:#fbd388;stroke:#fff2ce;stroke-width:3}
+.kin-tree text{font:bold 14px system-ui,sans-serif;fill:#e5faf5}
+.kin-tree .axis{font-size:10px;letter-spacing:1px;fill:#bbd5d8}
+.kin-status{border-inline-start:3px solid #fbd388;padding-inline-start:.85rem}

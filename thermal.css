@@ -1,0 +1,19 @@
+.thermal-hero{background:radial-gradient(ellipse at 78% 7%,#73503d,transparent 63%),linear-gradient(125deg,#152238,#432e36);border-bottom-color:#d79b73}
+#heat-bench{scroll-margin-top:104px}
+.thermal-controls:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem .9rem;align-items:center;margin-block:1rem}
+.thermal-controls label{font-weight:650;line-height:1.35}
+.thermal-controls span{display:block;color:#ffd8af;font-weight:450}
+.thermal-controls small{grid-column:2;line-height:1.2;color:#c3d4e1}
+.thermal-controls select,.thermal-controls button{min-height:44px;font:inherit;padding:.45rem .6rem;color:#f5f4f1;background:#26324a;border:1px solid #97a9c1;border-radius:.48rem}
+.thermal-controls button{justify-self:start;grid-column:1/-1}
+.thermal-controls input[type=range]{width:100%;min-height:44px;accent-color:#ffd8af;margin:0;touch-action:pan-y}
+.thermal-controls :is(button,select,input):focus-visible{outline:2px solid #fff;outline-offset:3px}
+.heat-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin-top:1rem}
+.heat-mat{display:grid;gap:.45rem;min-width:0;border:1px solid var(--swatch);border-radius:.65rem;background:#141d2c;color:#e6edf4;padding:.72rem}
+.heat-mat.water{--swatch:#99deed}.heat-mat.metal{--swatch:#ffd0ac}
+.heat-mat .kicker{color:var(--swatch);font-size:.76rem;margin:0}
+.heat-mat strong{font:700 clamp(1.18rem,4vw,1.65rem) system-ui,sans-serif}
+.heat-track{height:.48rem;background:#354155;border-radius:.3rem;overflow:hidden}
+.heat-track i{display:block;width:var(--rise);height:100%;background:var(--swatch)}
+.heat-scale-note{font-size:.86rem}
+.thermal-paths dt{font-weight:700;color:#e8eff6;margin-bottom:.25rem}.thermal-paths dd{margin:0 0 .7rem;line-height:1.6}

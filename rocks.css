@@ -1,0 +1,12 @@
+.rocks-hero{background:radial-gradient(ellipse at 78% 50%,#55465e,#292139 47%,#141a27 76%);border-color:#827092}
+.rock-objects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:530px;margin:16px 0}
+.rock-objects button{display:grid;place-items:center;min-width:0;min-height:125px;background:#171d29;color:#fbefe3;border:1px solid #8290a1;text-align:center}
+.rock-objects button[aria-pressed=true]{border-color:#ffdda6;box-shadow:inset 0 0 0 1px #ffdda6;background:#323042}
+.rock-objects svg{display:block;width:min(100%,105px);height:auto;margin:auto}
+.rock-test-row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.rock-test-row button,.rock-form button,.rock-form select,#cycle-reset{min-height:44px}
+.rock-form{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:16px}
+.rock-form label{flex-basis:100%;font-weight:650}
+.rock-form .earth-readout{flex-basis:100%}
+.rock-trail{overflow-wrap:anywhere;font-size:.94rem;color:#ffdaa5}
+#specimens,#cycle,#rock-references{scroll-margin-top:110px}

@@ -1,0 +1,11 @@
+.leaf-hero{background:radial-gradient(ellipse at 80% 18%,#51735b,#375444 46%,#192f35 78%);border-color:#9fbd8f}
+#leaf-viewer{scroll-margin-top:105px}#leaf-interactive[hidden]{display:none}
+.leaf-mode{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.leaf-mode button{min-height:44px}.leaf-mode button[aria-pressed=true]{color:#ffedbf;background:#465a49;border-color:#f9d692}
+.leaf-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:13px;align-items:start}
+.leaf-plate{width:100%;min-width:0;aspect-ratio:620/395;border:1px solid #748b82;border-radius:10px;overflow:hidden}
+.leaf-plate svg{display:block;width:100%;height:100%}.leaf-label{fill:#e9f1d9;font-size:20px;font-weight:650}.leaf-small{fill:#fff6e3;font-size:15px;font-weight:720}
+.leaf-flow{stroke-width:4;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke;filter:drop-shadow(0 1px 2px #131e24)}
+.leaf-flow.leaf-off{display:none}
+.leaf-inspector{padding:13px;background:#19333a;border:1px solid #789087;border-radius:9px}
+.leaf-inspector h3{margin:5px 0;font:400 1.7rem Georgia,serif}.leaf-inspector p{margin:6px 0}.leaf-inspector ol{padding-left:1.4rem;margin:8px 0}.leaf-inspector li{margin:6px 0}
+@media(max-width:700px){.leaf-layout{grid-template-columns:1fr}}

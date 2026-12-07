@@ -1,0 +1,17 @@
+#chem-guide,#atom-compare{scroll-margin-top:104px}
+.atom-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin-top:1rem}
+.atom-specimen{min-width:0;padding:clamp(.65rem,2.5vw,1.1rem);border:1px solid #5c837a;border-radius:.75rem;background:linear-gradient(150deg,#142e31,#101e2c)}
+.atom-specimen label{display:block;color:#b2e8d7;font-weight:700;margin-bottom:.25rem}
+.atom-specimen select{display:block;width:100%;min-width:0;min-height:44px;padding:.45rem .25rem;font:inherit;color:#f4fffc;background:#263e47;border:1px solid #87b7ae;border-radius:.38rem}
+.atom-specimen select:focus-visible{outline:2px solid #f6d69b;outline-offset:3px}
+.atom-data{margin-top:.6rem}
+.atom-count{display:block;color:#edf7f4;margin:.45rem 0 .12rem}
+.atom-dots{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;max-width:8.5rem;height:1.2rem;align-content:start}
+.atom-dots i{display:block;width:min(100%,7px);aspect-ratio:1;background:#ffd293;border-radius:50%}
+.atom-dots.neutrons i{background:#b0e9cb;border-radius:2px}
+.atom-dots.electrons i{background:#a9d8ff;border-radius:1px;transform:scale(.78) rotate(45deg)}
+.atom-charge{display:block;border-top:1px solid #4c676d;margin-top:.55rem;padding-top:.5rem;color:#fcdda6}
+.atom-note{color:#c5dcd8;font-size:.92rem}
+.atom-table{width:100%;border-collapse:collapse;text-align:left;font-size:.9rem;max-width:36rem}
+.atom-table caption{text-align:left;padding:.45rem 0;color:#d0e5dd}
+.atom-table td,.atom-table th{padding:.33rem .2rem;border-bottom:1px solid #44615f}

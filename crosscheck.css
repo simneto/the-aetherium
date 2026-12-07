@@ -1,0 +1,9 @@
+.crosscheck-hero{background:radial-gradient(ellipse at 78% 20%,#665a49,#39433f 44%,#172733 78%);border-color:#b4a17b}
+.crosscheck-pairs{display:grid;gap:11px}
+.crosscheck-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;align-items:start}
+.crosscheck-results article{scroll-margin-top:110px}
+.evidence-card dl{margin:0}.evidence-card dt{color:#ffe0ad;font-weight:650;margin-top:10px}.evidence-card dd{margin:3px 0 0;line-height:1.55}
+.crosscheck-inputs{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.crosscheck-inputs label{font-weight:650}.crosscheck-inputs select,.crosscheck-inputs button{max-width:100%;min-height:44px;min-width:0}
+#compare-cases[hidden]{display:none}
+@media(max-width:650px){.crosscheck-results{grid-template-columns:1fr}.crosscheck-inputs{display:grid;grid-template-columns:1fr}.crosscheck-inputs button{justify-self:start}}

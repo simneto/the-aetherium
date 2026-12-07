@@ -1,0 +1,10 @@
+.john-hero{background:repeating-linear-gradient(174deg,#403831 0 8px,#453732 8px 17px,#573d31 17px 28px,#424e43 28px 50px,#2a403b 50px 76px);border-color:#b99b73}
+#john-guide,#age-bracket{scroll-margin-top:100px}
+.john-column{display:grid;gap:3px;max-width:590px;margin:16px 0;border:1px solid #8f9384;background:#15272d;padding:4px;border-radius:8px}
+.john-column div{display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;min-height:46px;align-items:center;background:#494e55;padding:9px 12px}
+.john-column div:nth-child(2){background:#6a4d3e;min-height:66px}
+.john-column div span{color:#ffe8bf}
+#john-form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#john-form label,#john-feedback{flex-basis:100%}
+#john-form select,#john-form button{min-height:44px}
+#john-form select{min-width:0;max-width:100%}

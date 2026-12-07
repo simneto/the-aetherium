@@ -1,0 +1,16 @@
+.m87-hero{background:radial-gradient(ellipse at 80% 15%,#624031,transparent 61%),linear-gradient(125deg,#121b2b,#332833);border-bottom-color:#ae8171}
+.m87-photo{margin:1rem 0;background:#10151f;border:1px solid #825e5f;border-radius:.75rem;overflow:hidden}
+.m87-photo img{display:block;width:100%;height:auto}
+.m87-photo figcaption{font-size:.88rem;line-height:1.55;padding:.8rem;color:#e1e7ec}
+.m87-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem 1rem;align-items:center;margin:1rem 0}
+.m87-controls label{font-weight:650}.m87-controls output{display:block;font-weight:400;color:#ffd1a9}
+.m87-controls select,.m87-controls button{min-height:44px;color:#f8eee9;background:#263146;border:1px solid #9aa9c0;border-radius:.45rem;padding:.35rem .6rem;font:inherit}
+.m87-controls button{grid-column:1/-1;justify-self:start;cursor:pointer}
+.m87-controls input[type=range]{width:100%;margin:0;min-height:44px;accent-color:#ffc79d;touch-action:pan-y}
+.m87-controls :is(select,input,button):focus-visible{outline:2px solid #fff;outline-offset:3px}
+.m87-result{border-inline-start:3px solid #ffc79d;padding-inline-start:.8rem}
+.m87-bars{background:#101a27;border-radius:.5rem;padding:.7rem .9rem;margin:.8rem 0 1.1rem}
+.m87-bars span{display:block;font-size:.87rem;margin-bottom:.3rem;color:#e1e8f4}
+.m87-bars i{display:block;height:.5rem;border-radius:4px;background:#ffc79d;margin-bottom:.6rem}
+.m87-bars #m87-ring{background:#a2d8ee}
+#baseline-bench{scroll-margin-top:104px}

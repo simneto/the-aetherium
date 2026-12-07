@@ -1,0 +1,23 @@
+.science-hero{border-bottom-color:#7990a5;background-color:#162635}
+.science-index{background:radial-gradient(ellipse at 80% 4%,#3e6177,transparent 60%),linear-gradient(135deg,#0c1928,#263544)}
+.science-hero.ink-physics{background:radial-gradient(ellipse at 80% 4%,#1f6275,transparent 60%),linear-gradient(135deg,#101b29,#263c51)}
+.science-hero.ink-astronomy{background:radial-gradient(ellipse at 80% 4%,#474677,transparent 60%),linear-gradient(135deg,#131b31,#30334d)}
+.science-deck{max-width:860px;margin:0 auto 1.55rem;padding:0 .06rem}
+.science-deck h2{font:400 clamp(1.75rem,5vw,2.45rem)/1.14 Georgia,serif;margin:.4rem 0 .65rem}
+.science-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.science-tile{--accent:#badae8;min-width:0;display:flex;flex-direction:column;padding:clamp(.9rem,3vw,1.4rem);background:linear-gradient(160deg,#1a2a39,#121e2c 75%);border-radius:.75rem;border:1px solid #536878;border-top:3px solid var(--accent)}
+.science-tile.ink-earth{--accent:#f7cf9f}.science-tile.ink-life{--accent:#b6e4c5}.science-tile.ink-physics{--accent:#a4e1f0}.science-tile.ink-astronomy{--accent:#d7cffd}
+.science-tile .kicker{color:var(--accent);margin:0 0 .5rem}.science-tile h3{margin:0;font:400 clamp(1.35rem,3vw,1.75rem)/1.16 Georgia,serif}
+.science-tile p{margin:.6rem 0;color:#d4e1e7;line-height:1.55}
+.science-tile .science-tag{color:var(--accent);font-size:.94rem}
+.science-links{display:flex;align-items:center;flex-wrap:wrap;gap:.15rem .8rem}
+.science-tile .science-links,.science-tile .science-steps{margin-top:auto}
+.science-links a,.science-steps a,.science-toc a{display:inline-flex;align-items:center;min-height:44px;color:#b8ecf7;text-underline-offset:.2em}
+.science-steps,.science-toc{padding-inline-start:1.45rem;margin-bottom:0}.science-steps li,.science-toc li{padding-inline-start:.14rem}
+.science-cross article+article{border-top:1px solid #486373;padding-top:.7rem;margin-top:.6rem}
+#science-wings,#cross-wing,#physics-guide,#astronomy-guide,#life-foundations,#life-guide,[id^=life-]{scroll-margin-top:104px}
+.science-tile:target{outline:2px solid var(--accent);outline-offset:3px}
+.science-body a:focus-visible,.science-deck a:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:.18rem}
+@media(max-width:650px){.science-grid{grid-template-columns:minmax(0,1fr)}}
+.science-hero.ink-chemistry{background:radial-gradient(ellipse at 80% 4%,#407768,transparent 65%),linear-gradient(135deg,#0e2027,#18373a)}
+.science-tile.ink-chemistry{--accent:#aee6cf}

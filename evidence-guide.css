@@ -1,0 +1,24 @@
+.method-hero{background:radial-gradient(ellipse at 79% 5%,#416e7e,transparent 65%),linear-gradient(135deg,#102131,#283d4a 87%);border-color:#88a5b6}
+#method-routes,#method-cases,.method-card{scroll-margin-top:104px}
+.method-routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin-top:1rem}
+.method-route{min-width:0;background:#162a38;border:1px solid #536e7e;border-radius:.65rem;padding:.7rem}
+.method-route h3{margin:.35rem 0;font:400 1.25rem/1.2 Georgia,serif;color:#eaf5fa}
+.method-route p{font-size:.94rem}
+.method-route details summary{cursor:pointer;color:#bfe8ef}
+.method-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin-top:1rem}
+.method-card{--tint:#b9e1eb;min-width:0;background:linear-gradient(155deg,#192b3c,#111e2b);border:1px solid #516c80;border-top:3px solid var(--tint);border-radius:.7rem;padding:clamp(.7rem,2.2vw,1rem)}
+.method-card[data-wing=earth]{--tint:#f6cd9d}.method-card[data-wing=life]{--tint:#b7e9c9}.method-card[data-wing=physics]{--tint:#9fe6f6}.method-card[data-wing=astronomy]{--tint:#d9c9fa}.method-card[data-wing=chemistry]{--tint:#9de8d3}
+.method-card:target{outline:2px solid var(--tint);outline-offset:3px}
+.method-card h3{margin:.27rem 0;font:400 1.42rem/1.17 Georgia,serif}
+.method-card .kicker,.method-card dt{color:var(--tint)}
+.method-card dt{font-weight:700;margin:.7rem 0 .17rem}
+.method-card dd{margin:0;font-size:.96rem;color:#d9e8ef}
+.method-card .chapter-source{font-size:.87rem}
+.method-check:not([hidden]){display:flex;align-items:center;gap:.55rem;min-height:44px;cursor:pointer;color:#ebf7f5}
+.method-check input{width:1.2rem;height:1.2rem;accent-color:#b4edcb}
+.method-check input:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.method-progress{background:#122533;border:1px solid #587380;border-radius:.7rem;padding:.75rem}
+.method-progress p{margin:0 0 .3rem;color:#e0ffed}
+.method-progress progress{width:100%;height:1rem;accent-color:#a7e6cf}
+.method-progress small{display:block;margin-top:.2rem;color:#cadde6}
+@media(max-width:700px){.method-routes,.method-grid{grid-template-columns:minmax(0,1fr)}}

@@ -1,0 +1,16 @@
+.light-hero{background:radial-gradient(ellipse at 87% 0%,#483d74,transparent 65%),linear-gradient(144deg,#111b2d,#23334a);border-color:#7c719b}
+#line-atlas{scroll-margin-top:104px}
+.light-picker:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem;margin:.7rem 0}
+.light-picker label{font-weight:700}
+.light-picker select{min-height:44px;max-width:100%;font:inherit;color:#f6f2ff;background:#293a53;border:1px solid #8f9fbc;border-radius:.38rem;padding:.4rem}
+.light-picker select:focus-visible{outline:2px solid #ffd893;outline-offset:3px}
+.light-figure{margin:.7rem 0;padding:clamp(.6rem,2.8vw,1rem);border:1px solid #536882;border-radius:.8rem;background:#111e31}
+.light-figure h3{font:400 1.4rem Georgia,serif;margin:.15rem 0 .45rem}
+.light-diagram{display:block;width:100%;height:auto;max-width:660px;margin:auto}
+.light-diagram text{font:600 15px system-ui,sans-serif;fill:#e1eeff}
+.light-diagram .axis{stroke:#6e87a3;stroke-width:1}
+.light-diagram .line{stroke-width:2.2}
+.light-figure figcaption,.light-status{color:#cedcf0;font-size:.94rem}
+.light-table{border-collapse:collapse;width:100%;text-align:left;font-size:.92rem}
+.light-table caption{text-align:left;color:#dbe5f3;margin:.45rem 0}
+.light-table th,.light-table td{padding:.35rem .25rem;border-bottom:1px solid #4b6270;vertical-align:top}

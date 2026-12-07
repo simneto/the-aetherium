@@ -1,0 +1,1 @@
+.stock-bars{list-style:none;padding:0;display:grid;gap:9px}.stock-bars label{display:block}.stock-bars meter{width:min(100%,430px);height:18px;display:block;accent-color:var(--blue)}#system-plot{display:block;width:100%;height:auto;background:#0e1924;border:1px solid var(--line);border-radius:9px;margin:12px 0}#map-bench .controls{margin-bottom:8px}

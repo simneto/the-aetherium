@@ -1,0 +1,9 @@
+.field-time-hero{background:radial-gradient(ellipse at 80% 9%,#655951,#3b4141 46%,#1d2d37 80%);border-color:#c0a18a}
+#field-time-guide,.field-time-marker{scroll-margin-top:110px}
+.field-time-list{list-style:none;display:grid;gap:10px;padding:0}
+.field-time-list .card{border-left:3px solid #d4ab78}
+.field-time-list .card p{margin-top:8px}
+.field-time-list .card h3,.field-time-list .card .kicker{margin-top:2px}
+.field-time-controls label{display:block;font-weight:650;margin:8px 0}
+.field-time-controls select{max-width:100%;min-height:44px}
+.field-time-controls[hidden],.field-time-group[hidden]{display:none}

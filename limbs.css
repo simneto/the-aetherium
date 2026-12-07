@@ -1,0 +1,13 @@
+.limb-hero{background:radial-gradient(ellipse at 78% 18%,#617575,#344c55 47%,#1a2d38 78%);border-color:#aabaa9}
+#limb-viewer{scroll-margin-top:105px}
+.limb-plates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.limb-plate{background:repeating-linear-gradient(0deg,transparent 0 16px,#2b485240 17px 18px),#182e39;border:1px solid #69858d;border-radius:8px;padding:7px}
+.limb-plate h3{font:650 clamp(12px,3.3vw,17px) system-ui,sans-serif;margin:2px 0 8px;text-align:center}
+.limb-plate svg{display:block;width:100%;height:auto}
+.limb-outline{fill:#4b666878;stroke:#8eadac;stroke-width:1.4}
+.limb-bone{stroke:#d6ccb2;fill:none;stroke-linecap:round}
+.limb-plates.is-filtered .limb-bone{stroke:#8a9290}.limb-plates .limb-bone.highlight{stroke:#ffdaa0;filter:drop-shadow(0 0 4px #f1c17c)}
+.limb-controls{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.limb-controls button{min-height:44px}.limb-controls button[aria-pressed=true]{background:#405155;color:#fff0d2;border-color:#f6ce8f}
+.limb-controls[hidden],.limb-inspector[hidden]{display:none}
+.limb-inspector{padding:11px 13px;margin-top:12px;border:1px solid #748c91;border-radius:9px;background:#182f39}
+.limb-inspector h3{margin:4px 0 9px}.limb-inspector dl,.limb-text{margin:5px 0}.limb-inspector dt,.limb-text dt{font-weight:700;color:#ffdfa8;margin-top:8px}.limb-inspector dd,.limb-text dd{margin:3px 0 7px}

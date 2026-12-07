@@ -1,0 +1,8 @@
+.karst-hero{background:radial-gradient(ellipse at 78% 5%,#796445,#373a38 35%,#17232e 72%);border-color:#ab967b}
+.karst-drawing{border:1px solid #657f86;border-radius:10px;overflow:hidden;max-width:720px;margin-block:14px}
+.karst-drawing svg{width:100%;height:auto;display:block}
+#karst-form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#karst-form label,#karst-feedback{flex-basis:100%}
+#karst-form select,#karst-form button{min-height:44px}
+#karst-form select{min-width:0;max-width:100%;width:min(580px,100%)}
+#karst-guide{scroll-margin-top:100px}

@@ -1,0 +1,11 @@
+.transit-hero{background:radial-gradient(ellipse at 85% 20%,#514573 0,transparent 55%),linear-gradient(133deg,#10182b,#17243a 54%,#233951);border-color:#63577f}
+.transit-figure{margin:1.2rem 0;overflow:hidden;border:1px solid #536586;border-radius:1rem;background:#0d1729;padding:clamp(.65rem,3vw,1.1rem)}
+#visit-control{margin-bottom:.8rem}#visit-control:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+#visit-control label{font-weight:700}#visit-control select{font:inherit;color:#f3f6ff;background:#233552;border:1px solid #8296b7;border-radius:.5rem;min-height:44px;max-width:100%;padding:.45rem}
+#visit-control select:focus-visible{outline:3px solid #ffd393;outline-offset:3px}
+.transit-plot{display:block;width:100%;max-width:760px;height:auto;margin:auto}
+.transit-plot text{font-family:system-ui,sans-serif;fill:#d7e2fd;font-size:15px}
+.transit-plot .axis-name{font-weight:700}.transit-plot .grid{stroke:#485a78;stroke-width:1}.transit-plot .reference{stroke:#94abca;stroke-dasharray:4 4}.transit-plot .midline{stroke:#93a8ce;stroke-dasharray:2 4}
+.transit-key{display:flex;flex-wrap:wrap;gap:.4rem 1rem;list-style:none;padding:0;margin:.65rem 0 .1rem;color:#dde9ff;font-size:.87rem}.transit-key span{margin-right:.22rem}
+.k1{color:#9fe8ff;fill:#9fe8ff}.k2{color:#ffcc98;fill:#ffcc98}.k3{color:#dcbbff;fill:#dcbbff}.k4{color:#adecc0;fill:#adecc0}
+#visit-status{color:#e1ebff;font-size:.95rem;margin-top:.5rem}

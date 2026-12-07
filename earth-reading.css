@@ -1,0 +1,8 @@
+.reading-hero{background:radial-gradient(ellipse at 78% 26%,#594d3c,#33342e 41%,#19242a 75%);border-color:#9f8868}
+.earth-reading .panel{max-width:860px;margin-inline:auto}
+.earth-reading .panel p{max-width:72ch;line-height:1.7}
+.earth-reading .panel h2{font:400 clamp(25px,5vw,39px)/1.16 Georgia,serif}
+.earth-reading .panel h3{margin-bottom:6px}
+.earth-reading #contents a{display:inline-flex;align-items:center;min-height:44px}
+.earth-chapter{scroll-margin-top:100px}
+.chapter-source{padding-top:12px;border-top:1px solid #425963}

@@ -1,0 +1,9 @@
+.volcano-hero{background:radial-gradient(ellipse at 78% 20%,#66564d,#3d3b39 47%,#172631 77%);border-color:#ad9275}
+#volcano-guide,#deposit-sketch{scroll-margin-top:100px}
+.volcano-controls{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.volcano-controls button{min-height:44px}
+.volcano-controls [aria-pressed=true]{background:#4a3f37;border-color:#f6d4a0;color:#fff0d8}
+.volcano-sketch{max-width:720px;border:1px solid #779091;border-radius:9px;overflow:hidden}
+.volcano-sketch svg{display:block;width:100%;height:auto}
+.volcano-sketch text{fill:#fff2d6;stroke:#243541;stroke-width:3;paint-order:stroke;font-size:16px;font-weight:700}
+.volcano-sketch .volcano-hidden{display:none}

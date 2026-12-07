@@ -1,0 +1,8 @@
+.scab-hero{background:radial-gradient(ellipse at 80% 9%,#65746b,#414a44 46%,#1d2d37 81%);border-color:#b2a98c}
+#scab-guide,#scab-desk{scroll-margin-top:100px}
+.scab-stack{display:grid;gap:3px;max-width:620px;margin:14px 0;background:#22343c;border:1px solid #738a88;border-radius:8px;overflow:hidden}
+.scab-stack div{display:flex;align-items:center;justify-content:space-between;gap:5px 12px;flex-wrap:wrap;min-height:54px;padding:8px 12px;background:radial-gradient(circle at 10px 10px,#a28464 2px,transparent 3px) 0 0/26px 21px,#635044}
+.scab-stack div:nth-child(2){background:repeating-linear-gradient(#426265 0 6px,#536e6d 7px 11px);min-height:66px}
+.scab-stack span{color:#fff0d3}
+#scab-form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}#scab-form label,#scab-feedback{flex-basis:100%}
+#scab-form select,#scab-form button{min-height:44px}#scab-form select{min-width:0;max-width:100%;width:min(100%,520px)}

@@ -1,0 +1,13 @@
+.seismic-hero{background:radial-gradient(ellipse at 82% 28%,#3d5354,#243c42 45%,#111e2b 77%);border-color:#809d9d}
+.seis-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.seis-tools label,.seis-tools button,#epicenter-form select,#epicenter-form button{min-height:44px}
+.seis-tools label{display:flex;align-items:center;gap:7px;border:1px solid #637986;border-radius:8px;padding:5px 9px;background:#172530}
+.seis-tools input{accent-color:#eccc96}
+.seis-map{max-width:590px;margin:10px auto;border:1px solid #6b8389;border-radius:10px;overflow:hidden}
+.seis-map svg{display:block;width:100%;height:auto}
+.seis-map .ring-hidden{display:none}
+.seis-stations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.seis-stations h4{margin:4px 0}
+#epicenter-form{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}#epicenter-form label,#epicenter-feedback{flex-basis:100%}
+#station-map{scroll-margin-top:110px}
+@media(max-width:570px){.seis-stations{grid-template-columns:1fr}}

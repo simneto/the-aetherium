@@ -1,0 +1,13 @@
+.coast-hero{background:radial-gradient(ellipse at 79% 19%,#516855,#354941 47%,#172b33 77%);border-color:#a0af90}
+#coast-guide{scroll-margin-top:110px}
+.coast-controls{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:12px 0}
+.coast-controls label{display:flex;align-items:center;gap:6px;min-height:40px}
+.coast-controls input{accent-color:#f4c986}
+.coast-controls select{min-height:44px}
+#coast-chart{display:block;width:100%;max-width:690px;height:auto;border:1px solid #6d8789;border-radius:9px;background:#192d36}
+#coast-chart text{fill:#f7ebd2;font-family:system-ui,sans-serif;font-size:18px}
+.coast-table table{width:100%;border-collapse:collapse;max-width:620px;table-layout:fixed;font-variant-numeric:tabular-nums}
+.coast-table caption{text-align:left;padding-block:9px;color:#f4dbac;font-weight:650}
+.coast-table th,.coast-table td{padding:7px 4px;border-bottom:1px solid #627986;overflow-wrap:anywhere;text-align:right}
+.coast-table th:first-child{text-align:left}
+.coast-table tr.selected th,.coast-table tr.selected td{background:#354744;color:#fff0cb}

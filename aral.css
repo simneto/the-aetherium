@@ -1,0 +1,12 @@
+.aral-hero{background:radial-gradient(ellipse at 76% 17%,#497475,#304f49 45%,#1a3038 78%);border-color:#a4ab8b}
+#aral-guide{scroll-margin-top:110px}
+.aral-gallery{display:grid;gap:12px}
+.aral-gallery h3{margin:.25rem 0}
+.aral-frame img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid #778e8e;max-width:700px;margin-block:8px}
+.aral-frame p{margin-block:.7rem}
+.aral-observation{color:#f3e5c7}
+.aral-compare-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px;margin:12px 0}
+.aral-compare-controls label{font-weight:650}.aral-compare-controls select{display:block;width:100%;min-height:44px;margin-top:4px;padding-inline:6px}
+.aral-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#aral-compare[hidden]{display:none}
+@media(max-width:570px){.aral-pair{grid-template-columns:1fr}}

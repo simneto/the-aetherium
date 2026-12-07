@@ -1,0 +1,12 @@
+.canyon-hero{background:repeating-linear-gradient(176deg,#442f2a 0 8px,#4e352e 9px 18px,#55372e 19px 42px);border-color:#caa578}
+.canyon-secondary{margin-left:6px}
+.canyon-cut{margin:12px 0;max-width:710px;border:1px solid #76868d;border-radius:10px;overflow:hidden}
+.canyon-cut svg{width:100%;height:auto;display:block}.canyon-cut figcaption{padding:8px 12px;color:#e9d9bb}
+#canyon-guide,#canyon-desk{scroll-margin-top:105px}
+.canyon-options{display:flex;flex-wrap:wrap;gap:8px}.canyon-options button{min-height:44px}
+.canyon-options [aria-pressed=true]{border-color:#ffdda6;color:#ffe7b9;background:#473933}
+#canyon-form fieldset{border:1px solid #657681;border-radius:8px;padding:12px;margin:0 0 12px;min-width:0}
+#canyon-form legend{font-weight:650;color:#f3dec2}
+#canyon-form label{display:flex;gap:8px;align-items:flex-start;padding:8px 2px;min-height:44px}
+#canyon-form input{accent-color:#e7bd8a;margin-top:5px}
+@media(max-width:420px){.canyon-secondary{margin:7px 0 0}}

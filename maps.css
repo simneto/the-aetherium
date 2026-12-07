@@ -1,0 +1,10 @@
+.maps-hero{background:radial-gradient(ellipse at 78% 25%,#605447,#3a403b 45%,#19242b 78%);border-color:#ac987b}
+.overlay-tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.overlay-tools label,.overlay-tools button{min-height:44px}
+.overlay-tools label{display:flex;gap:6px;align-items:center;padding:5px 9px;border:1px solid #75878d;border-radius:7px;background:#25383d}
+.overlay-tools input{accent-color:#e5c390}
+.overlay-map{max-width:720px;border:1px solid #788d90;border-radius:10px;overflow:hidden}
+.overlay-map svg{display:block;width:100%;height:auto}
+.overlay-map .layer-off{display:none}
+#map-reading{scroll-margin-top:100px}
+.overlay-map [data-drawing=units].layer-off ~ [data-drawing=trace]{stroke:#f0be99}

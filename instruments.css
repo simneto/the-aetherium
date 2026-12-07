@@ -1,0 +1,5 @@
+.instrument-card{display:grid;grid-template-columns:1fr minmax(230px,.9fr);gap:18px;align-items:center;margin-top:16px}
+.instrument-figure{background:#111c26;border:1px solid #4c6570;border-radius:10px;margin:0;padding:10px}
+.instrument-figure svg{display:block;width:100%;height:auto}.instrument-figure figcaption{font-size:13px;color:#c2d1d5;padding:4px 6px}
+#instrument-comparison,#brief-cards{margin-top:14px}.brief-controls{display:grid;gap:7px}.brief-controls label{font-size:14px}
+@media(max-width:680px){.instrument-card{grid-template-columns:1fr}}

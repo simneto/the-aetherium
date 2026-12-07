@@ -1,0 +1,8 @@
+.life-hero{background:radial-gradient(ellipse at 76% 18%,#48665c,#324b46 40%,#142d34 79%);border-color:#a8bb9c}
+.fossil-hero{background:repeating-linear-gradient(173deg,#554c3c 0 9px,#5f523f 9px 15px,#495040 15px 30px,#394742 30px 48px);border-color:#a6ad88}
+#life-guide,#fossil-guide,#fossil-check{scroll-margin-top:105px}
+.life-hero a{margin-top:7px}
+#fossil-form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#fossil-form label,#fossil-feedback{flex-basis:100%}
+#fossil-form button,#fossil-form select{min-height:44px}
+#fossil-form select{width:min(100%,640px);min-width:0}

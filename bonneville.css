@@ -1,0 +1,10 @@
+.bonneville-hero{background:radial-gradient(ellipse at 78% 18%,#6c7966,#3c5752 47%,#1b303a 79%);border-color:#adc1a9}
+#bonneville-guide,#lake-profile{scroll-margin-top:110px}
+.bonne-controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.bonne-controls button{min-height:44px}
+.bonne-controls button[aria-pressed=true]{background:#3c5856;border-color:#fae0aa;color:#fff0d0}
+.bonne-drawing{max-width:720px;border:1px solid #789496;border-radius:9px;overflow:hidden}
+.bonne-drawing svg{display:block;width:100%;height:auto}
+.bonne-drawing circle{fill:#ffe0a0}
+.bonne-drawing text{fill:#fff1db;font-size:18px;font-weight:700;paint-order:stroke;stroke:#243540;stroke-width:3}
+.bonne-drawing .bonne-hidden{display:none}

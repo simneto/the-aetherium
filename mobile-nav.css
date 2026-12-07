@@ -1,0 +1,7 @@
+.wing-menu-toggle{display:none}
+@media(max-width:760px){
+ .wing-menu-toggle{display:inline-flex;align-items:center;min-height:44px;padding:7px 12px;gap:5px;cursor:pointer;border:1px solid #587181;border-radius:8px;background:#172735;color:#e8f2ed;font:600 14px/1.35 system-ui,sans-serif}
+ .wing-menu-toggle:focus-visible{outline:2px solid #e6c78c;outline-offset:3px}
+ .wing-menu-toggle+nav[hidden]{display:none!important}
+ .masthead>.wing-menu-toggle{margin:0 max(16px,calc((100% - 1120px)/2)) 10px}
+}

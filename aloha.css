@@ -1,0 +1,19 @@
+.aloha-hero{background:radial-gradient(ellipse at 83% 8%,#34786f,transparent 58%),linear-gradient(140deg,#0e202b,#173951);border-color:#538d8c}
+.aloha-figure{margin:1.1rem 0;background:#0e1c2c;border:1px solid #557780;border-radius:.9rem;padding:clamp(.55rem,2.4vw,1rem)}
+.aloha-control:not([hidden]){display:flex;flex-wrap:wrap;gap:.35rem .8rem;align-items:center;margin-bottom:.7rem}
+.aloha-control label{font-weight:700}
+.aloha-control select{min-height:44px;max-width:100%;font:inherit;font-size:.91rem;color:#ecfffc;background:#243e48;border:1px solid #83aeb0;border-radius:.38rem;padding:.32rem}
+.aloha-control select:focus-visible{outline:2px solid #ffd893;outline-offset:3px}
+.aloha-chart{display:block;width:100%;height:auto;max-width:760px;margin:auto}
+.aloha-chart text{font-family:system-ui,sans-serif;fill:#dfedff;font-size:15px}
+.aloha-chart .ph-grid{stroke:#3e526a;stroke-width:1}.aloha-chart .ph-band{fill:#3b566b}
+.ph-measured{fill:#9de4ff;color:#9de4ff}.ph-calculated{stroke:#ffcc91;color:#ffcc91;fill:none;stroke-width:1.05}
+.aloha-key{display:flex;gap:.25rem 1.15rem;flex-wrap:wrap;list-style:none;padding:0;margin:.45rem 0 .12rem;font-size:.88rem;color:#dfedff}
+.aloha-key span{margin-right:.15rem}
+#aloha-status{font-size:.93rem;color:#e0f0f1;margin-top:.45rem}
+.aloha-table{border-collapse:collapse;width:100%;max-width:36rem;text-align:left;font-size:.94rem}
+.aloha-table caption{text-align:left;margin:.5rem 0;font-weight:700;color:#c5ecdf}
+.aloha-table td,.aloha-table th{border-bottom:1px solid #4c656e;padding:.45rem .2rem;vertical-align:top}
+.aloha-table small{display:block;color:#cadbdd}
+#aloha-record{scroll-margin-top:104px}
+#aloha-record details code{overflow-wrap:anywhere}

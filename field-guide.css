@@ -1,0 +1,8 @@
+.field-hero{background:radial-gradient(ellipse at 82% 35%,#535f49,#34443c 47%,#15242d 78%);border-color:#a19872}
+.smoky-hero{background:radial-gradient(ellipse at 75% 7%,#717b65,#3a5451 50%,#1b3038 80%);border-color:#a6b1a0}
+.field-routes{display:grid;gap:10px}.field-routes .card h3,.field-routes .card p{margin-top:4px}.field-routes .card li a{display:inline-flex;min-height:38px;align-items:center}
+.field-method dt{font-weight:750;color:#ffe0ad;margin:15px 0 4px}.field-method dd{margin:0;max-width:72ch;line-height:1.6}
+.smoky-diagram{border:1px solid #71888a;border-radius:9px;overflow:hidden;margin:12px 0;max-width:680px}
+.smoky-diagram svg{display:block;width:100%;height:auto}
+.smoky-diagram figcaption{padding:10px;background:#1d2b36;color:#dedecf}
+#reading-routes,#case-shelf,#smoky-reading{scroll-margin-top:100px}

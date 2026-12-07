@@ -1,0 +1,22 @@
+.ridge-hero{background:radial-gradient(ellipse at 77% 88%,#144e5c 0%,#132f3e 39%,#0a1b28 72%);border-color:#46818c}
+.ridge-controls{display:flex;flex-wrap:wrap;gap:8px}
+.ridge-controls button,#ridge-form button{min-height:44px}
+.ridge-controls button[aria-pressed=true]{border-color:#e9cca0;color:#fce6bf;background:#314848}
+.ridge-display{background:#101a24;border:1px solid #466676;border-radius:9px;padding:14px;margin-block:15px;max-width:760px}
+.ridge-axis{display:flex;justify-content:space-between;color:#d9e8eb;font:.78rem/1.5 system-ui,sans-serif}
+.ridge-axis b{color:#f8d7a2}
+.ridge-bands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-height:82px;margin:5px 0;background:repeating-linear-gradient(140deg,#0e1b26 0 7px,#1a2934 7px 9px)}
+.ridge-bands>div{display:flex;width:var(--span);min-width:0}
+#west-bands{justify-self:end;border-right:1px solid #e9cca0}
+#east-bands{justify-self:start;border-left:1px solid #e9cca0}
+.ridge-band{min-width:0;display:grid;place-items:center;background:#28515a;color:#fff3d5;font-weight:750;font-size:.72rem;overflow:hidden;border:1px solid #0f2a34}
+.ridge-band.reversed{background:repeating-linear-gradient(140deg,#523a2a 0 5px,#6b4831 5px 8px)}
+.ridge-band.selected{box-shadow:inset 0 0 0 2px #ffdfa3;background-color:#3b7074}
+.ridge-slider{max-width:540px}
+.ridge-slider label{display:block;font-weight:650}
+.ridge-slider input{display:block;width:100%;height:44px;accent-color:#efc885}
+#ridge-form fieldset{border:1px solid #627685;border-radius:8px;padding:10px;margin:0 0 14px;min-width:0}
+#ridge-form legend{padding:0 5px;font-weight:650;color:#fff0d9}
+#ridge-form label{min-height:44px;display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;padding:8px}
+#ridge-form input{accent-color:#f1c88e}
+#transect,#ridge-check{scroll-margin-top:100px}

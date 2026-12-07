@@ -1,0 +1,17 @@
+.breath-hero{background:radial-gradient(ellipse at 80% 0,#305d6a 0,transparent 65%),linear-gradient(130deg,#111c2a,#193344);border-bottom:1px solid #5e8c99}
+.breath-controls:not([hidden]){display:flex;gap:.55rem;flex-wrap:wrap;margin-block:1rem}
+.breath-controls button{font:inherit;font-weight:650;color:#eaf4f8;background:#1c3243;border:1px solid #799db1;border-radius:.5rem;padding:.42rem .8rem;min-height:44px}
+.breath-controls button[aria-pressed=true]{background:#abeee9;color:#102a38;border-color:#abeee9}
+.breath-controls button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.breath-plate{margin:1rem 0;background:#101e2a;border:1px solid #4e6c7b;border-radius:.8rem;overflow:hidden}
+.breath-plate svg{display:block;width:100%;max-width:510px;margin:auto}
+.breath-plate figcaption{padding:0 .8rem .85rem;color:#d3e5e9;font-size:.87rem}
+.breath-ribs{fill:none;stroke:#698b9e;stroke-width:2;stroke-dasharray:4 5}
+.breath-airway,.breath-branch{fill:none;stroke:#92bccc;stroke-width:7;stroke-linecap:round}
+.breath-branch{stroke-width:3}
+.breath-lung{fill:#316472;stroke:#a9d1dd;stroke-width:1.8}
+.breath-air{fill:none;stroke:#abeee9;stroke-width:3;stroke-linecap:round}
+.breath-muscle{fill:none;stroke:#ffc3a8;stroke-width:4;stroke-linecap:round}
+.breath-caption,.gas-o,.gas-c{fill:#ddf0f3;text-anchor:middle;font:700 10px system-ui,sans-serif;letter-spacing:.7px}
+.gas-o,.gas-c{font-size:13px;fill:#abeee9}.gas-c{fill:#ffc3a8}
+.breath-status{padding-inline-start:.8rem;border-inline-start:3px solid #abeee9}

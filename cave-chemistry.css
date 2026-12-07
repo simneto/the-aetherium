@@ -1,0 +1,15 @@
+.cave-hero{background:radial-gradient(ellipse at 85% 0%,#5d465e,transparent 64%),linear-gradient(140deg,#111e2f,#2d282e 85%);border-color:#8c717f}
+#cave-compare{scroll-margin-top:104px}
+.cave-picker:not([hidden]){display:flex;flex-wrap:wrap;gap:.35rem .7rem;align-items:center;margin-bottom:.8rem}
+.cave-picker label{font-weight:700}
+.cave-picker select{min-height:44px;max-width:100%;font:inherit;color:#f5f4ff;background:#343447;border:1px solid #a999ae;border-radius:.38rem;padding:.36rem}
+.cave-picker select:focus-visible{outline:2px solid #ffd893;outline-offset:3px}
+.cave-crossings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.cave-crossings.is-single{grid-template-columns:minmax(0,1fr)}
+.cave-figure{margin:0;min-width:0;border:1px solid #707789;background:#182330;padding:clamp(.6rem,2vw,.9rem);border-radius:.8rem}
+.cave-figure h3{font:400 1.3rem Georgia,serif;margin:.25rem 0 .6rem;color:#f0eef8}
+.cave-figure svg{display:block;width:100%;height:auto;max-width:520px;margin:auto}
+.cave-figure svg text{font:600 13px system-ui,sans-serif;fill:#f1ecfa}
+.cave-figure figcaption{color:#dbe3e9;margin-top:.55rem;font-size:.93rem}
+.cave-status{color:#c5e3eb;font-size:.9rem}
+@media(max-width:640px){.cave-crossings{grid-template-columns:minmax(0,1fr)}}
