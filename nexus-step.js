@@ -151,6 +151,7 @@ if(id('search-results')){
       add('Two Caves, Two Acids','guide','Chemistry','Compare how different acids dissolved limestone in Mammoth Cave and Carlsbad Cavern.','cave-chemistry.html','cave chemistry Mammoth Cave Carlsbad Cavern limestone gypsum calcite dissolution');
       add('The Lines in Light','guide','Chemistry','Compare laboratory reference lines and zoom in on sodium’s yellow doublet.','atomic-light.html','atomic spectra NIST spectroscopy wavelength sodium helium hydrogen absorption emission');
       add('Same Balance, Different Speed','guide','Chemistry','Compare two reversible reaction speeds that tend to the same equilibrium mixture.','equilibrium.html','chemical equilibrium kinetics rates catalyst reversible');
+      add('Institute Gallery','canon','Sciences','Explore sixteen fictional illustrations of the science wings and Institute spaces.','institute-gallery.html','institute gallery pictures art liminal dreamcore cyberpunk concourse greenhouse observatory beyond the threshold drowned index tidal door spore garden prism chamber');
       add('Evidence Field Guide','guide','Sciences','Read five research cases by comparing observations, inferences, and limits.','evidence-guide.html','evidence field guide science compendia methods observation inference cross-check reading route');
       scienceRecords.forEach(([path,title,subject,detail,source,tags])=>add(title,'science',subject,detail,path,tags));
       [
