@@ -1,0 +1,21 @@
+.horizons-hero{background:radial-gradient(ellipse at 90% 0%,#6e5269,transparent 60%),linear-gradient(135deg,#13283c,#303142 80%);border-color:#9b8599}
+.horizons-stops{display:flex;flex-wrap:wrap;gap:.3rem .65rem;margin:.8rem 0;font-size:.91rem}
+.horizons-stops a{min-height:44px;display:inline-flex;align-items:center;padding:.15rem .55rem;border:1px solid #547184;border-radius:.5rem;color:#cceaf1}
+.horizons-progress{color:#c9e5f5;font-weight:650}
+.horizons-scene,.horizons-science,#horizon-verdict{scroll-margin-top:98px}
+.horizons-scene:target,.horizons-science:target,#horizon-verdict:target{outline:2px solid #f0cb9e;outline-offset:3px}
+.horizons-scene figure{margin:.9rem 0;border:1px solid #637990;border-radius:.75rem;overflow:hidden;background:#111e2a}
+.horizons-scene img{display:block;width:100%;height:auto;aspect-ratio:2;object-fit:cover;object-position:50% 49%}
+.horizons-scene figcaption{font-size:.8rem;color:#d5bea3;padding:.45rem .65rem}
+.horizons-scene details,#horizon-verdict details{background:#152633;border:1px solid #547080;border-radius:.55rem;padding:.6rem .7rem}
+.horizons-scene summary,#horizon-verdict summary{cursor:pointer;color:#b9e7ee}
+.horizons-records dt{font-weight:750;color:#f7d3a3}
+.horizons-records dd{margin:0 0 .55rem}
+.scene-next a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:.24em}
+#horizon-form fieldset{border:1px solid #5d778a;border-radius:.5rem;padding:.5rem .65rem;min-width:0}
+#horizon-form legend{padding-inline:.2rem;color:#f5d2a0}
+#horizon-form label{display:flex;align-items:flex-start;gap:.5rem;padding:.35rem;min-height:44px;cursor:pointer}
+#horizon-form input{accent-color:#ffd591;margin-top:.36rem;flex:0 0 auto}
+#horizon-form button{min-height:44px;margin-top:.6rem;padding:.4rem .7rem;font:700 .9rem system-ui,sans-serif;background:#f0cca1;border:0;border-radius:.4rem;color:#152332;cursor:pointer}
+#horizon-feedback{min-height:2.3em;color:#e2edfa}
+@media(max-width:560px){.horizons-scene img{aspect-ratio:1.46}}
